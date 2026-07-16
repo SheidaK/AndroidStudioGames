@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Game</string>
+    <string name="play">Play!</string>
+    <string name="take_a_guess">Take a guess!</string>
+    <string name="your_guess_is">Your guess is&#8230;</string>
+    <string name="you_took_0_attempts">You took 0 attempts</string>
+    <string name="radiobutton_easy">Easy</string>
+    <string name="radiobutton_medium">Medium</string>
+    <string name="radiobutton_hard">Hard</string>
+    <string name="difficulty">Difficulty</string>
+    <string name="language">Language</string>
+    <string name="appearance">Appearance</string>
+    <string name="radiobutton_light">Light</string>
+    <string name="remain">Time remaining:</string>
+    <string name="radiobutton_dark">Dark</string>
+    <string name="button_apply">Apply</string>
+    <string name="seconds_remaining">Seconds remaining: "</string>
+    <string name="text_start">Start now!</string>
+    <string name="text_attempts">You took %1$d attempts!</string>
+    <string name="text_guess_a_number_from">Guess a number from 0 to %1$d!</string>
+    <string name="done">"done!"</string>
+    <string name="Timer">"Timer"</string>
+    <string name="move">"Moves"</string>
+    <string name="correct">"You are correct!"</string>
+    <string name="out_of_bounds">"Input out of bounds, try again!"</string>
+    <string name="high">"You are too high!"</string>
+    <string name="low">"You are too low!"</string>
+    <string name="over">"YOU LOSE!"</string>
+    <string name="overGame">"GAME OVER"</string>
+    <string name="congrats">"Congratulations! You win!"</string>
+    <string name="start">Start now!!</string>
+    <string name="score">"Score: "</string>
+    <string name="time">"Time: "</string>
+</resources>
+

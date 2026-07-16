@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Game</string>
+    <string name="button_apply">Appliquer</string>
+    <string name="play">Jouer!</string>
+    <string name="radiobutton_dark">Sombre</string>
+    <string name="radiobutton_easy">Facile</string>
+    <string name="radiobutton_hard">Difficile</string>
+    <string name="radiobutton_light">Lumière</string>
+    <string name="radiobutton_medium">Moyen</string>
+    <string name="take_a_guess">Deviner!</string>
+    <string name="appearance">Choisissez l\'apparence</string>
+    <string name="language">Choisissez la langue</string>
+    <string name="difficulty">"Choisissez la difficulté "</string>
+    <string name="text_attempts">Vous avez pris %1$d tentatives!</string>
+    <string name="text_guess_a_number_from">Devinez un nombre de 0 à %1$d!</string>
+    <string name="text_start">"Commencez maintenant "</string>
+    <string name="you_took_0_attempts">"Vous avez pris 0 tentatives "</string>
+    <string name="your_guess_is">"Votre devin c'est&#8230;"</string>
+    <string name="seconds_remaining">"Secondes restantes: "</string>
+    <string name="done">Termine!</string>
+    <string name="high">Tu es trop haut!</string>
+    <string name="low">Tu es trop bas!</string>
+    <string name="over">" Jeu terminé VOUS PERDEZ"</string>
+    <string name="out_of_bounds">Entrée hors limites essayez à nouveau</string>
+    <string name="correct">Vous avez raison!</string>
+    <string name="start">Commencez maintenant!</string>
+    <string name="remain">Temps restant:</string>
+    <string name="Timer">Minuteur</string>
+    <string name="move">Bouger</string>
+    <string name="score">Marquer: </string>
+    <string name="time">Temps: </string>
+    <string name="overGame">JEU TERMINE</string>
+    <string name="congrats">Felicitation! Vous gagnez!</string>
+</resources>

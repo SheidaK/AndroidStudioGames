@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/grass"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/l_bg_mole"
+
+    tools:context=".minigames.MinigameMole">
+
+    <TextView
+        android:id="@+id/timeView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="267dp"
+        android:layout_marginTop="160dp"
+        android:layout_marginEnd="89dp"
+        android:layout_marginBottom="592dp"
+        android:text="@string/time"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/heart1"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="262dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@+id/heart2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/d_heart_full" />
+
+    <ImageView
+        android:id="@+id/heart2"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@+id/heart3"
+        app:layout_constraintStart_toEndOf="@+id/heart1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/d_heart_full" />
+
+    <ImageView
+        android:id="@+id/heart3"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/heart2"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/d_heart_full" />
+
+    <TableLayout
+        android:id="@+id/board"
+        android:layout_width="412dp"
+        android:layout_height="401dp"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TableRow
+            android:id="@+id/row1"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/card00"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/hole"
+                android:padding="0dp"
+                android:scaleType="fitCenter" />
+
+            <ImageButton
+                android:id="@+id/card01"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/hole"
+                android:padding="0dp"
+                android:scaleType="fitCenter" />
+
+            <ImageButton
+                android:id="@+id/card02"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/hole"
+                android:padding="0dp"
+                android:scaleType="fitCenter" />
+
+        </TableRow>
+
+        <TableRow
+            android:id="@+id/row2"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/card03"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/hole"
+                android:padding="0dp"
+                android:scaleType="fitCenter" />
+
+            <ImageButton
+                android:id="@+id/card04"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/hole"
+                android:padding="0dp"
+                android:scaleType="fitCenter" />
+
+            <ImageButton
+                android:id="@+id/card05"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/hole"
+                android:padding="0dp"
+                android:scaleType="fitCenter" />
+
+        </TableRow>
+
+        <TableRow
+            android:id="@+id/row3"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/card06"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/hole"
+                android:padding="0dp"
+                android:scaleType="fitCenter" />
+
+            <ImageButton
+                android:id="@+id/card07"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/hole"
+                android:padding="0dp"
+                android:scaleType="fitCenter" />
+
+            <ImageButton
+                android:id="@+id/card08"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/hole"
+                android:padding="0dp"
+                android:scaleType="fitCenter" />
+
+        </TableRow>
+
+    </TableLayout>
+
+    <Button
+        android:id="@+id/play"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="128dp"
+        android:background="#B5D32C"
+        android:onClick="onClickPlay"
+        android:text="@string/play"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/Score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="160dp"
+        android:layout_marginEnd="334dp"
+        android:layout_marginBottom="592dp"
+        android:text="@string/score"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/dead"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Score" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

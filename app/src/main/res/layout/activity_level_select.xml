@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_centerHorizontal="false"
+    android:layout_centerVertical="false"
+    android:background="@drawable/l_bg"
+    tools:context=".LevelSelect">
+
+    <ImageView
+        android:id="@+id/lv1"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="212dp"
+        android:onClick="onClickSelectLevel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/level1" />
+
+    <ImageView
+        android:id="@+id/lv2"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="212dp"
+        android:onClick="onClickSelectLevel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/lv3"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/lv1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/level2" />
+
+    <ImageView
+        android:id="@+id/lv3"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="212dp"
+        android:layout_marginEnd="32dp"
+        android:onClick="onClickSelectLevel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/level3" />
+
+    <ImageView
+        android:id="@+id/lv4"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="32dp"
+        android:onClick="onClickSelectLevel"
+        app:layout_constraintEnd_toStartOf="@+id/lv5"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lv1"
+        app:srcCompat="@drawable/level4" />
+
+    <ImageView
+        android:id="@+id/lv5"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="32dp"
+        android:onClick="onClickSelectLevel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/lv4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lv2"
+        app:srcCompat="@drawable/level5" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="50dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/ico_settings" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
